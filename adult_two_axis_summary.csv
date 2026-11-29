@@ -1,0 +1,25 @@
+defence,method,leak_top10_unusual,forgetting,utility
+Output noise σ=0,Retrain (matched),0.63,unchanged (weights untouched),held-out acc 80.7%
+Output noise σ=0,Relabel,0.96,unchanged (weights untouched),held-out acc 80.7%
+Output noise σ=0.1,Retrain (matched),0.56,unchanged (weights untouched),held-out acc 80.7%
+Output noise σ=0.1,Relabel,0.93,unchanged (weights untouched),held-out acc 80.7%
+Output noise σ=0.3,Retrain (matched),0.36,unchanged (weights untouched),held-out acc 77.8%
+Output noise σ=0.3,Relabel,0.55,unchanged (weights untouched),held-out acc 77.8%
+Output noise σ=0.5,Retrain (matched),0.17,unchanged (weights untouched),held-out acc 70.8%
+Output noise σ=0.5,Relabel,0.21,unchanged (weights untouched),held-out acc 70.8%
+Batching k=1,Fine-tune,0.04,LiRA forgotten 5%,same model quality
+Batching k=10,Fine-tune,0.04,LiRA forgotten 16%,deletions delayed until k requests
+Batching k=50,Fine-tune,0.08,LiRA forgotten 21%,deletions delayed until k requests
+Batching k=1,NegGrad+,0.64,LiRA forgotten 63%,same model quality
+Batching k=10,NegGrad+,0.4,LiRA forgotten 53%,deletions delayed until k requests
+Batching k=50,NegGrad+,0.12,LiRA forgotten 32%,deletions delayed until k requests
+Batching k=1,Relabel,0.96,LiRA forgotten 84%,same model quality
+Batching k=10,Relabel,0.64,LiRA forgotten 84%,deletions delayed until k requests
+Batching k=50,Relabel,0.48,LiRA forgotten 79%,deletions delayed until k requests
+Batching k=1,Retrain (matched),0.48,LiRA forgotten 95%,same model quality
+Batching k=10,Retrain (matched),0.56,LiRA forgotten 95%,deletions delayed until k requests
+Batching k=50,Retrain (matched),0.56,LiRA forgotten 95%,deletions delayed until k requests
+Regularisation: none,Retrain (matched),0.3,exact retrain (forgets by construction),"test acc 81.1%, gap 18.1 pts"
+Regularisation: weight decay 1e-3,Retrain (matched),0.5,exact retrain (forgets by construction),"test acc 82.4%, gap 15.8 pts"
+Regularisation: dropout 0.5,Retrain (matched),0.5,exact retrain (forgets by construction),"test acc 82.6%, gap 13.4 pts"
+Regularisation: weight decay 1e-2,Retrain (matched),0.3,exact retrain (forgets by construction),"test acc 84.2%, gap 1.7 pts"

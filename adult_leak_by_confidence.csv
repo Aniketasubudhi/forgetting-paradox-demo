@@ -1,0 +1,4 @@
+confidence_band,trials,median_rank,top10_rate,share_unusual
+< 1e-10 (certain),59,485.5,0.034,0.22
+1e-10 to 1e-4,62,19.0,0.5,0.613
+> 1e-4 (less sure),79,1.0,0.747,0.62

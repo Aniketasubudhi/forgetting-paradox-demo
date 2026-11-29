@@ -1,0 +1,29 @@
+family,group,comparison,median_rank_A,median_rank_B,p,p_holm,significant
+method vs matched retrain,trial_random,Retrain (independent) vs Retrain (matched),289.0,278.5,0.5478432873892165,1.0,no
+method vs matched retrain,trial_random,Fine-tune vs Retrain (matched),486.0,278.5,1.7834859541905418e-06,1.2484401679333793e-05,yes
+method vs matched retrain,trial_random,NegGrad+ vs Retrain (matched),456.75,278.5,0.2869651358827313,1.0,no
+method vs matched retrain,trial_random,Relabel vs Retrain (matched),2.0,278.5,9.273115493285847e-14,9.273115493285847e-13,yes
+method vs matched retrain,trial_random,SISA vs Retrain (matched),219.0,278.5,0.34897891422019744,1.0,no
+ranking vs single-model,trial_random,Retrain (matched): ranking vs single-model,278.5,383.5,6.532795730259899e-06,4.5729570111819294e-05,yes
+ranking vs single-model,trial_random,Retrain (independent): ranking vs single-model,289.0,431.0,9.865496061152163e-07,7.89239684892173e-06,yes
+ranking vs single-model,trial_random,Fine-tune: ranking vs single-model,486.0,506.0,0.060649683923586675,0.12129936784717335,no
+ranking vs single-model,trial_random,NegGrad+: ranking vs single-model,456.75,516.5,5.580223042602826e-05,0.00033481338255616957,yes
+ranking vs single-model,trial_random,Relabel: ranking vs single-model,2.0,4.0,5.505589824574999e-09,6.056148807032498e-08,yes
+ranking vs single-model,trial_random,SISA: ranking vs single-model,219.0,444.5,1.5277307525188946e-11,1.8332769030226736e-10,yes
+method vs matched retrain,trial_unusual,Retrain (independent) vs Retrain (matched),1.0,1.0,0.42300296677099203,1.0,no
+method vs matched retrain,trial_unusual,Fine-tune vs Retrain (matched),199.5,1.0,2.915674570545542e-13,2.6241071134909876e-12,yes
+method vs matched retrain,trial_unusual,NegGrad+ vs Retrain (matched),2.0,1.0,0.052905380285683375,0.31743228171410026,no
+method vs matched retrain,trial_unusual,Relabel vs Retrain (matched),1.0,1.0,1.9891287668030616e-07,1.5913030134424493e-06,yes
+method vs matched retrain,trial_unusual,SISA vs Retrain (matched),3.5,1.0,0.5066230014185948,1.0,no
+ranking vs single-model,trial_unusual,Retrain (matched): ranking vs single-model,1.0,1.5,0.00011583971796214834,0.0005791985898107416,yes
+ranking vs single-model,trial_unusual,Retrain (independent): ranking vs single-model,1.0,3.5,0.0013907646203708598,0.005563058481483439,yes
+ranking vs single-model,trial_unusual,Fine-tune: ranking vs single-model,199.5,248.0,0.5433671085868694,0.5433671085868694,no
+ranking vs single-model,trial_unusual,NegGrad+: ranking vs single-model,2.0,3.0,0.026042049632403454,0.07812614889721037,no
+ranking vs single-model,trial_unusual,Relabel: ranking vs single-model,1.0,1.5,2.073157522192735e-07,2.0731575221927353e-06,yes
+ranking vs single-model,trial_unusual,SISA: ranking vs single-model,3.5,89.0,4.018639927601674e-07,3.6167759348415065e-06,yes
+unusual vs random,both,Retrain (matched): unusual vs random,1.0,278.5,7.819541518093151e-08,3.1278166072372603e-07,yes
+unusual vs random,both,Retrain (independent): unusual vs random,1.0,289.0,7.772074968568577e-09,3.8860374842842886e-08,yes
+unusual vs random,both,Fine-tune: unusual vs random,199.5,486.0,0.07115843743466431,0.07115843743466431,no
+unusual vs random,both,NegGrad+: unusual vs random,2.0,456.75,2.209301529488884e-05,6.627904588466652e-05,yes
+unusual vs random,both,Relabel: unusual vs random,1.0,2.0,0.00017066472830185822,0.00034132945660371645,yes
+unusual vs random,both,SISA: unusual vs random,3.5,219.0,3.0695534291780106e-09,1.8417320575068063e-08,yes
