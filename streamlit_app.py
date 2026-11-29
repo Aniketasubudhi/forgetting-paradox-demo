@@ -9,7 +9,8 @@ import pandas as pd
 import streamlit as st
 
 HERE = Path(__file__).parent
-DATA, FIGS = HERE / "data", HERE / "figures"
+DATA = HERE / "data" if (HERE / "data").exists() else HERE
+FIGS = HERE / "figures" if (HERE / "figures").exists() else HERE
 
 st.set_page_config(page_title="The Forgetting Paradox", page_icon="🔍", layout="wide")
 
